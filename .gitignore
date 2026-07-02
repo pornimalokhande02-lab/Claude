@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/downloads/*
+data/page_images/*
+data/output/*
+!data/downloads/.gitkeep
+!data/page_images/.gitkeep
+!data/output/.gitkeep
